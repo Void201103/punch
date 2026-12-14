@@ -1,5 +1,5 @@
 window.MINT_CONFIG = {
-  contractAddress: "0x0000000000000000000000000000000000000000",
+  contractAddress: "0xbf38323ef15779e9d412356cbd757ae84e6223b5",
   chainId: 56,
   chainIdHex: "0x38",
   rpcUrl: "https://bsc-dataseed.binance.org",

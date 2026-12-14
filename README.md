@@ -19,3 +19,8 @@ an independent tribute, not affiliated with the zoo.
 
 Contract source: `contracts/Punch.sol`. Metadata: `metadata/<tokenId>`,
 images: `images/<variant>.jpg`. Owner/treasury: 0xvoid.ai.
+
+- **Contract (BNB Chain):** `0xbf38323ef15779e9d412356cbd757ae84e6223b5`
+  (source verified on Sourcify, exact match). Distinguish this collection
+  from same-name tokens/collections by this contract address only.
+- **Deploy tx:** `0xa73804478711d44740adbd1d98747ff20f4da68ecbc7937842f0613b59174d0e`
